@@ -1,0 +1,42 @@
+{
+   "action": {
+      "default_icon": "icons/icon.png",
+      "default_popup": "html/popup.html",
+      "default_title": "twitter画像原寸ボタン"
+   },
+   "author": "hogashi",
+   "background": {
+      "service_worker": "js/background.bundle.js"
+   },
+   "content_scripts": [
+      {
+         "js": [
+            "js/main.bundle.js"
+         ],
+         "matches": [
+            "https://twitter.com/*",
+            "https://x.com/*",
+            "https://mobile.twitter.com/*",
+            "https://mobile.x.com/*",
+            "https://tweetdeck.twitter.com/*",
+            "https://pro.twitter.com/*",
+            "https://pro.x.com/*",
+            "https://pbs.twimg.com/*"
+         ]
+      }
+   ],
+   "description": "twitterの画像ツイートにボタンを追加する拡張機能。【修正版】引用ツイート(やスレッド内の別ツイート)の画像を一緒に開かないようにした。",
+   "icons": {
+      "128": "icons/icon.png",
+      "16": "icons/icon.png",
+      "48": "icons/icon.png"
+   },
+   "manifest_version": 3,
+   "name": "twitter画像原寸ボタン (修正版)",
+   "options_page": "html/popup.html",
+   "permissions": [
+      "tabs",
+      "storage"
+   ],
+   "version": "7.1.1.1"
+}
